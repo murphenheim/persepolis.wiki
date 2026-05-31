@@ -172,3 +172,55 @@ The changes can be found at the following link:
 
 A pull request submitted to the github page of the project.  
 [https://github.com/persepolisdm/persepolis/pull/1124](https://github.com/persepolisdm/persepolis/pull/1124)
+
+
+
+# **Project Maintainability Assessment**
+
+## **Documentation**
+
+**Score:** 3/5
+
+The project provides sufficient documentation for understanding the basic functionality and setup process. However, some aspects of the documentation are incomplete, making onboarding and issue resolution more difficult for new contributors.
+
+**Suggested Improvement:** Provide more developer-oriented documentation, including architectural overviews and contribution guidelines.
+
+## **Source Code Quality**
+
+**Score:** 5/5
+
+The source code is well-structured and organized, making it relatively easy to locate, understand, and modify the components involved in the selected issues. In particular, the graphical user interface (GUI) is clearly separated from the business logic, which improves readability and maintainability.
+
+**Suggested Improvement:** Continue maintaining the current code organization and coding standards as the project evolves.
+
+## **Testing Support**
+
+**Score:** 0/5
+
+The project does not provide any automated tests. As a result, verifying changes requires manual testing, which increases the risk of introducing regressions.
+
+**Suggested Improvement:** Introduce unit and integration tests and provide documentation on how to execute them.
+
+## **Community Support**
+
+**Score:** 4/5
+
+The maintainers and contributors are generally responsive and helpful. Their feedback was valuable for understanding the project and validating proposed fixes. However, response times may vary depending on contributor availability.
+
+**Suggested Improvement:** Encourage more consistent and timely feedback on issues and pull requests.
+
+## **Development Environment**
+
+**Score:** 4/5
+
+The project is built using Python, Qt, and other widely used libraries, making the development environment relatively straightforward to set up. Although a requirements.txt file is provided, some dependencies were missing or not clearly documented, which created minor setup difficulties.
+
+**Suggested Improvement:** Provide a step-by-step setup guide and ensure that all required dependencies are listed and kept up to date.
+
+## **Overall Assessment**
+
+**Overall Score:** 3.5/5
+
+Overall, the project demonstrates a good level of maintainability. The source code is well organized and easy to modify, while the development environment is relatively accessible. The main areas requiring improvement are testing support and documentation. Addressing these issues would further reduce maintenance effort and improve the experience for future contributors.
+
+
